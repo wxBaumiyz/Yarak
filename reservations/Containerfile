@@ -13,8 +13,6 @@ FROM docker.io/library/python:3.12-slim@sha256:df5f432ededef71dda688441d1e57f631
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
     PORT=9000
-# pip bei jedem Build auf die neueste Version heben
-RUN pip install --no-cache-dir --upgrade pip
 RUN useradd --create-home --uid 10001 appuser
 COPY --from=build /install /usr/local
 USER appuser
