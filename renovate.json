@@ -45,6 +45,20 @@
       "pinDigests": true
     },
     {
+      "description": "uv-Installer-Image (ghcr.io/astral-sh/uv): Version per PR aktualisieren, sha256-Digest immer pinnen (Reproduzierbarkeit).",
+      "matchManagers": [
+        "dockerfile"
+      ],
+      "matchDatasources": [
+        "docker"
+      ],
+      "matchPackageNames": [
+        "ghcr.io/astral-sh/uv",
+        "astral-sh/uv"
+      ],
+      "pinDigests": true
+    },
+    {
       "description": "GitHub-Actions: python-version in setup-python (ci.yml) ist Projektkonvention (3.12) - nie automatisch anfassen, taucht auch nicht mehr als 'blocked' auf. Action-Versionen (checkout, setup-python, renovatebot/github-action) duerfen normal aktualisieren (z.B. setup-python v5->v7).",
       "matchManagers": [
         "github-actions"
